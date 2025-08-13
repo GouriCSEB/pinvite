@@ -1,0 +1,196 @@
+:root{
+  --bg:#FFF6F3;               /* soft shell */
+  --card:#ffffff;             /* cards */
+  --ink:#161514;              /* primary text */
+  --muted:#6a6a6a;            /* secondary text */
+  --rose-200:#f3c7d5;         /* light pink band */
+  --rose-500:#d45b89;         /* heading accent */
+  --plum:#5e1d47;             /* deep accent */
+  --pill:#12100e;             /* dark pill button */
+  --outline:#e9e1dc;          /* soft outlines */
+  --radius-lg:22px;
+  --radius-xl:30px;
+  --shadow:0 12px 30px rgba(0,0,0,.08);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+
+.topbar{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:20px clamp(16px,5vw,28px);
+}
+.brand{
+  font-weight:700;
+  font-size:28px;
+  letter-spacing:.2px;
+}
+.skip{
+  background:transparent;
+  border:0;
+  color:#8a8080;
+  font-weight:500;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.shell{max-width:760px;margin:0 auto;padding:0 clamp(14px,4vw,24px)}
+
+.slider{display:flex; overflow:hidden; position:relative; scroll-behavior:smooth}
+.slide{
+  flex:0 0 100%;
+  padding:16px 0 8px;
+  display:flex; flex-direction:column; align-items:flex-start;
+  gap:18px;
+}
+
+/* Cards */
+.card{
+  background:var(--card);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  border:1px solid rgba(0,0,0,.04);
+}
+
+/* Slide 1 calendar */
+.cal-card{padding:0}
+.cal-top{
+  background:var(--rose-200);
+  color:#6b004a;
+  display:grid; grid-template-columns:repeat(6,1fr);
+  gap:0; padding:14px 18px; font-weight:700; letter-spacing:.08em;
+}
+.cal-top .dow{display:flex; align-items:center; justify-content:center}
+.cal-grid{
+  display:grid; grid-template-columns:repeat(6,1fr);
+  gap:14px; padding:22px 20px 26px;
+  align-items:center; justify-items:center;
+  font-weight:500;
+}
+.cal-grid .pill{
+  background:#111; color:#fff; border-radius:999px; padding:8px 12px; font-weight:700;
+}
+.cal-grid .chip{
+  width:42px; height:58px; border-radius:18px;
+  background:#f0e7e1; display:grid; place-items:center;
+  box-shadow:0 6px 16px rgba(0,0,0,.08) inset;
+}
+.cal-grid .chip img{width:36px; height:36px; object-fit:cover; border-radius:50%}
+
+/* Slide 2 event */
+.event-card{padding:0}
+.event-head{display:grid; grid-template-columns:auto 1fr auto; gap:14px; padding:16px 18px}
+.date-badge{
+  background:#f2c5d6; color:#6b004a; border-radius:16px; padding:6px 10px; text-align:center; width:64px;
+}
+.date-badge strong{display:block; font-size:20px}
+.date-badge span{font-size:12px; font-weight:700; letter-spacing:.06em}
+.event-meta h3{margin:2px 0 6px; font-size:18px}
+.event-meta p{margin:0; color:#5d5d5d; font-weight:500}
+.meta-dot::before{content:"•"; margin:0 8px; color:#999}
+.carat{border:0; background:#f1edea; width:34px; height:34px; border-radius:12px; cursor:pointer}
+
+.event-hero{position:relative; padding:0 16px 16px}
+.poster{
+  height:200px; border-radius:22px; background:#e9d1b6; position:relative;
+  overflow:hidden;
+}
+.poster .book{position:absolute; inset:auto 18% 18% auto; width:160px; height:100px; background:#d65a61; border-radius:10px}
+.poster .paper{position:absolute; right:26px; top:20px; width:120px; height:120px; background:#fff6; border-radius:6px}
+.poster .globe{position:absolute; left:18px; bottom:24px; width:78px; height:78px; background:#9bc4b4; border-radius:50%}
+.event-hero .more{
+  position:absolute; right:26px; bottom:26px; width:42px; height:42px; border-radius:16px;
+  background:#4b3f39; color:#fff; border:0; font-weight:700; cursor:pointer;
+}
+.avatar.tag{
+  position:absolute; left:26px; top:12px; display:flex; gap:8px; align-items:center;
+  background:#4b3f39; color:#fff; padding:6px 10px; border-radius:999px;
+  box-shadow:var(--shadow);
+}
+.avatar.tag img{width:24px; height:24px; object-fit:cover; border-radius:50%}
+.avatar.tag em{font-style:normal; font-weight:600}
+
+/* Slide 3 invites */
+.stack{display:flex; flex-direction:column; gap:18px}
+.invite-card{
+  display:flex; gap:12px; align-items:flex-start; background:#f3c7d5; padding:14px; border-radius:20px; box-shadow:var(--shadow)
+}
+.invite-card.deeper{background:#efb7cb}
+.invite-card .avatar{width:44px; height:44px; border-radius:50%; object-fit:cover}
+.invite-body p{margin:2px 0 10px}
+.invite-body .accent{color:#6b004a}
+.choices{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:6px}
+.choice{
+  border:0; padding:10px 14px; border-radius:999px; font-weight:600; background:#f2e8e4; cursor:pointer
+}
+.choice.yes{background:#e8f6ea}
+.choice.no{background:#f9eaea}
+.choice.maybe{background:#f6eddc}
+.choice.solid{background:#6b004a; color:#fff}
+.invite-body small{color:#6a6a6a}
+
+/* Slide copy */
+.copy{padding:2px 2px 6px}
+.heading{font-size:28px; color:var(--rose-500); margin:4px 0 4px}
+.sub{font-size:18px; color:#2c2c2c}
+
+/* Controls */
+.controls{display:flex; align-items:center; justify-content:space-between; padding:10px 0 22px}
+.dots{display:flex; gap:10px}
+.dot{
+  width:10px; height:10px; border-radius:50%; border:0; background:#d6cfc9; cursor:pointer
+}
+.dot.active{background:#1f1c19}
+.cta{
+  background:var(--pill); color:#fff; border:0; font-weight:600; font-size:16px;
+  padding:16px 24px; border-radius:999px; cursor:pointer;
+  box-shadow:0 8px 24px rgba(0,0,0,.18);
+}
+
+/* Signup section */
+.signup{
+  margin-top:16px;
+  background:#fff; border-top:1px solid var(--outline);
+  padding:40px clamp(18px,5vw,28px) 28px;
+}
+.signup h2{font-size:28px; text-align:center; margin:0 0 6px}
+.signup .blurb{color:#6a6a6a; text-align:center; margin:0 0 22px}
+.auth{display:grid; gap:16px; max-width:720px; margin:0 auto}
+.auth-btn{
+  display:flex; align-items:center; gap:12px; justify-content:center;
+  background:#fff; border:2px solid var(--outline);
+  padding:16px 18px; border-radius:999px; color:#111; font-weight:500; text-decoration:none;
+}
+.auth-btn:hover{border-color:#d7cdc7}
+.ico{display:inline-grid; place-items:center; width:26px; height:26px}
+.ico svg{width:22px; height:22px; fill:#111}
+
+.legal{
+  text-align:center; color:#6a6a6a; margin:18px 0 0;
+}
+.legal a{color:#6b004a; font-weight:600}
+
+.login-strip{
+  margin-top:22px; background:#eadfd9; padding:18px; text-align:center; border-radius:14px;
+}
+.login-strip a{color:#6b004a; font-weight:700}
+
+.footer{padding:26px; text-align:center; color:#6a6a6a}
+
+/* Desktop polish */
+@media (min-width: 900px){
+  .slide{gap:22px}
+  .poster{height:260px}
+  .heading{font-size:34px}
+  .sub{font-size:20px}
+}

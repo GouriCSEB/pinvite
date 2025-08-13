@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pinvite — Shared Social Calendar</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="brand">Pinvite</div>
+    <button class="skip" data-skip>Skip</button>
+  </header>
+
+  <!-- Onboarding slider -->
+  <main class="shell">
+    <section class="slider" id="slider" aria-label="Pinvite intro">
+      <!-- Slide 1 -->
+      <article class="slide">
+        <div class="card cal-card">
+          <div class="cal-top">
+            <span class="dow">M</span><span class="dow">T</span><span class="dow">W</span>
+            <span class="dow">T</span><span class="dow">F</span><span class="dow">S</span>
+          </div>
+          <div class="cal-grid">
+            <!-- simple, decorative date grid -->
+            <span>28</span><span>29</span><span>30</span><span class="pill dark">01</span><span>02</span>
+            <span class="chip"><img alt="" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=80&auto=format&fit=crop" /></span>
+            <span>05</span><span>06</span>
+            <span class="chip"><img alt="" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=80&auto=format&fit=crop" /></span>
+            <span class="chip"><img alt="" src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=80&auto=format&fit=crop" /></span>
+            <span>09</span><span>10</span>
+            <span>12</span><span>13</span><span>14</span><span>15</span>
+            <span class="chip"><img alt="" src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?q=80&w=80&auto=format&fit=crop" /></span>
+            <span>17</span>
+          </div>
+        </div>
+
+        <div class="copy">
+          <h2 class="heading">Share Calendars</h2>
+          <p class="sub">Keep friends in the loop with simple, fun calendar sharing.</p>
+        </div>
+      </article>
+
+      <!-- Slide 2 -->
+      <article class="slide">
+        <div class="card event-card">
+          <div class="event-head">
+            <div class="date-badge">
+              <strong>12</strong>
+              <span>JUN</span>
+            </div>
+            <div class="event-meta">
+              <h3>Yorkville Young Readers Book Club</h3>
+              <p>Mon – Wed · <span class="meta-dot"></span> 11:30 AM – 2:30 PM</p>
+            </div>
+            <button class="carat" aria-label="expand">▾</button>
+          </div>
+          <div class="event-hero">
+            <span class="avatar tag">
+              <img alt="" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=64&auto=format&fit=crop" />
+              <em>Jenna</em>
+            </span>
+            <!-- decorative illustration placeholder -->
+            <div class="poster">
+              <span class="book"></span>
+              <span class="paper"></span>
+              <span class="globe"></span>
+            </div>
+            <button class="more">•••</button>
+          </div>
+        </div>
+
+        <div class="copy">
+          <h2 class="heading">Personalized Plans</h2>
+          <p class="sub">Bring your plans to life with GIFs, photos, and videos.</p>
+        </div>
+      </article>
+
+      <!-- Slide 3 -->
+      <article class="slide">
+        <div class="stack">
+          <div class="invite-card">
+            <img class="avatar" alt="" src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?q=80&w=64&auto=format&fit=crop" />
+            <div class="invite-body">
+              <p><strong>della</strong> invited you to <strong class="accent">Study Session at La Reunion</strong></p>
+              <div class="choices">
+                <button class="choice yes">👍 Yes</button>
+                <button class="choice no">👎 No</button>
+                <button class="choice maybe">🖐️ Maybe</button>
+              </div>
+              <small>22 minutes ago</small>
+            </div>
+          </div>
+
+          <div class="invite-card deeper">
+            <img class="avatar" alt="" src="l.webp" />
+            <div class="invite-body">
+              <p><strong>Josh</strong> invited you to <strong class="accent">The Marias Show</strong></p>
+              <div class="choices">
+                <button class="choice yes solid">✔ Yes</button>
+                <button class="choice no">👎 No</button>
+                <button class="choice maybe">🖐️ Maybe</button>
+              </div>
+              <small>1 hour ago</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="copy">
+          <h2 class="heading">Stay Organized</h2>
+          <p class="sub">Manage your invites and chat with groups in the Inbox.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Pagination + actions -->
+    <div class="controls">
+      <div class="dots" role="tablist" aria-label="slides">
+        <button class="dot active" data-dot="0" aria-label="Slide 1"></button>
+        <button class="dot" data-dot="1" aria-label="Slide 2"></button>
+        <button class="dot" data-dot="2" aria-label="Slide 3"></button>
+      </div>
+      <button class="cta" data-next>Next</button>
+    </div>
+  </main>
+
+  <!-- Signup Panel -->
+  <section class="signup" id="signup">
+    <h2>Sign up for Pinvite</h2>
+    <p class="blurb">Create a profile, make plans, follow friends, and more.</p>
+
+    <div class="auth">
+      <a href="#" class="auth-btn">
+        <span class="ico g">
+          <!-- Google G -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.8 10.2H12v3.8h5.6c-.3 1.8-2 5.2-5.6 5.2a6.6 6.6 0 1 1 0-13.2c1.9 0 3.3.8 4 1.4l2.7-2.6C17.5 3.2 15 2 12 2a10 10 0 1 0 0 20c5.8 0 9.6-4.1 9.6-9.9 0-.7-.1-1.2-.2-1.9Z"/></svg>
+        </span>
+        Sign up with Google
+      </a>
+
+      <a href="#" class="auth-btn">
+        <span class="ico apple">
+          <!-- Apple -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.2 2c.1 1-.4 2-.9 2.6-.6.7-1.6 1.2-2.6 1.1-.1-1 .4-2 .9-2.7.6-.7 1.7-1.2 2.6-1ZM20.6 17.1c-.5 1.2-.8 1.7-1.5 2.7-1 1.5-2.3 3.4-4.1 3.4-1.5 0-2-.9-3.8-.9-1.9 0-2.3.9-3.9.9-1.8 0-3.1-1.7-4.2-3.3C1.2 18 0 14.5 1.4 11.7c1-2 2.9-3.2 4.9-3.2 1.7 0 3 1 3.8 1 .8 0 2.4-1.2 4.2-1 .7.1 2.8.3 4.1 2.2-3.6 2-3 7.2.2 8.4Z"/></svg>
+        </span>
+        Sign up with Apple
+      </a>
+
+      <a href="#" class="auth-btn">
+        <span class="ico phone">
+          <!-- Phone -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2h10.8C18.8 2 20 3.2 20 4.6v14.8c0 1.4-1.2 2.6-2.6 2.6H6.6C5.2 22 4 20.8 4 19.4V4.6C4 3.2 5.2 2 6.6 2Zm.9 2.2a.9.9 0 0 0-.9.9v13.8c0 .5.4.9.9.9h9c.5 0 .9-.4.9-.9V5.1a.9.9 0 0 0-.9-.9h-9Zm4.5 14.1a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg>
+        </span>
+        Sign up with Phone Number
+      </a>
+    </div>
+
+    <p class="legal">By signing up, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</p>
+
+    <div class="login-strip">
+      Already have an account? <a href="#">Log in</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    © <span id="yr"></span> Pinvite
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
